@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: aliceblue;
+    min-height: auto;
+    min-height: 100vh;
+
+
+    
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px;
+    background-color: aliceblue;
+    box-shadow: 0px 4px 8px 0px #96929233;
+    
+
+   
+}
+
+ul li{
+    text-decoration: none;
+    list-style: none;
+    
+}
+
+nav .navs {
+    display: flex;
+    gap:20px;
+    
+    
+}
+
+
+
+nav .icon{
+    display: flex;
+    gap:20px;
+
+    
+    
+}
+
+.hero{
+    background-image:url(bod.jpeg) ;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 500px;
+}
+
+.line ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+    padding: 25px;
+    font-size: 2rem;
+
+}
+
+
+
+.icon{
+    border-bottom: 20px;
+     
+      
+
+}
+
+.line ul li{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    padding: 25px;
+     border-bottom: 2px solid #c4c4c4;
+
+
+}
+
+
+.end{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 300px;
+   
+}
+
+.end img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.end h2 {
+    place-self: center;
+    margin: 0;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+   
+    font-size: 30px;
+
+}
